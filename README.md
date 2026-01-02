@@ -1,6 +1,6 @@
-# 📊 Zara Product Sales Analysis (SQL & Python)
+# Zara Product Sales Analysis (SQL & Python)
 
-## 📌 Project Overview
+## Project Overview
 This project demonstrates end-to-end **data analysis using SQL and Python**, focusing on exploratory data analysis (EDA) of Zara product sales data.  
 The workflow includes **database schema design, data import, data quality checks, SQL-based EDA**, and **Python-based visualization**, following industry best practices for reproducibility and security.
 
@@ -12,8 +12,8 @@ The goal of this project is to showcase:
 
 ---
 
-## 📁 Project Structure
-
+##  Project Structure
+```
 SQL_PORTOFOLIO/
 │
 ├── data/
@@ -33,25 +33,25 @@ SQL_PORTOFOLIO/
 │
 ├── visualization.ipynb
 └── README.md
-
+```
 
 ---
 
-## 🗂 Dataset Description
+## Dataset Description
 The dataset contains **20,252 product records** related to Zara clothing products, including:
 - Product metadata (name, description, material, origin)
 - Pricing information
 - Sales volume
 - Promotion, seasonality, and section labels
 
-## 🧾 Data Dictionary
+## Data Dictionary
 A complete description of all columns, data types, and examples is available in:
 
-📄 **`data_dictionary.md`**
+ **`data_dictionary.md`**
 
 ---
 
-## 🏗 Database Setup
+##  Database Setup
 
 ### Table Creation
 A PostgreSQL table was created to store the dataset using explicit data types for analytical consistency.
@@ -67,7 +67,7 @@ The dataset was imported from CSV into PostgreSQL using **pgAdmin4** to ensure c
 
 ---
 
-## 🔍 Data Quality Check
+##  Data Quality Check
 
 The following checks were performed using SQL:
 - Missing values
@@ -87,7 +87,7 @@ Given the negligible proportion of missing values, **no row removal or imputatio
 
 ---
 
-## 📊 Exploratory Data Analysis (SQL)
+##  Exploratory Data Analysis (SQL)
 
 EDA was conducted entirely using SQL queries, focusing on:
 - Dataset overview (counts, price statistics)
@@ -156,7 +156,7 @@ The following visualizations were produced:
 
 - Product Positioning Performance
 
-## 📊 Visualization Notebook
+##  Visualization Notebook
 
 All code used to generate the visualizations can be found in:  
 [visualization.ipynb](visualization.ipynb)
@@ -199,7 +199,7 @@ Potential next steps to extend this analysis:
 - Expand the analysis into predictive modeling (e.g., sales forecasting).
 - Perform comparative analysis across multiple brands or product categories.
 
-## 🛠 Tools & Technologies
+## Tools & Technologies
 
 | Category                  | Tools / Technologies                  |
 |---------------------------|---------------------------------------|
